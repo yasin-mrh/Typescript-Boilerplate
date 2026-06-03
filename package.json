@@ -4,12 +4,13 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "rimraf dist/ && node build.js",
+    "clean": "rimraf dist/",
+    "type-check": "tsc --noEmit",
+    "build": "node build.js",
     "start": "node dist/index.js",
     "dev:tsc": "tsc --watch --preserveWatchOutput",
     "dev:node": "node --watch dist/index.js",
-    "dev:esbuild": "pnpm run build --watch",
-    "dev": "run-p dev:*",
+    "dev": "pnpm run build && run-p dev:*",
     "format:check": "prettier --check .",
     "format:fix": "prettier --write ."
   },
