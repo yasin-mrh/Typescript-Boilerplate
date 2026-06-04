@@ -5,6 +5,6 @@ await esbuild.build({
     outfile: "dist/index.js",
     bundle: true,
     platform: "node",
-    target: "node20.20",
+    target: "node20",
     format: "esm",
 });
