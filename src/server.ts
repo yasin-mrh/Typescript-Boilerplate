@@ -4,7 +4,6 @@ import app from './app.ts';
 
 const PORT = 8000;
 
-// TODO: Pass express app to this 
 const server = http.createServer(app);
 
 server.listen(PORT, () => {
