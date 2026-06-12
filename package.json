@@ -8,7 +8,6 @@
     "type-check": "tsc",
     "build": "node build.js",
     "start": "node dist/server.js",
-    "fire": "pnpm run clean && pnpm run build && pnpm run start",
     "dev": "node --watch src/server.ts",
     "format:check": "prettier --check .",
     "format:fix": "prettier --write ."
@@ -31,6 +30,7 @@
     "cors": "^2.8.6",
     "express": "^5.2.1",
     "knex": "^3.2.10",
-    "pg": "^8.21.0"
+    "pg": "^8.21.0",
+    "zod": "^4.4.3"
   }
 }

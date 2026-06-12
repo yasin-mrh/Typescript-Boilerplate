@@ -4,16 +4,16 @@
  * @type { Object.<string, import("knex").Knex.Config> }
  */
 export default {
-  development: {
-    client: 'postgresql',
-    connection: {
-      database: 'postgres',
-      user:     'postgres',
-      password: '12345'
+    development: {
+        client: "postgresql",
+        connection: {
+            database: "postgres",
+            user: "postgres",
+            password: "12345",
+        },
+        pool: {
+            min: 2,
+            max: 10,
+        },
     },
-    pool: {
-      min: 2,
-      max: 10
-    }
-  },
 };

@@ -1,14 +1,14 @@
-import express from 'express';
-import cors from 'cors';
+import express from "express";
+import cors from "cors";
 
-import { addCustomer, getCustomers } from './database/customer.model.ts';
+import { addCustomer, getCustomers } from "./models/customer.model.ts";
 
-import type { Express } from 'express';
-import type { CustomerDTO } from './database/customer.model.ts';
+import type { Express } from "express";
+import type { CustomerDTO } from "./models/customer.model.ts";
 
 const app: Express = express();
 
-app.use(cors())
+app.use(cors());
 
 app.use(express.json());
 
@@ -19,9 +19,9 @@ app.post("/customer", async (req, res) => {
 });
 
 app.get("/customer", async (req, res) => {
-    await getCustomers().then(customers => {
-        res.status(200).json(customers)
-    })
-})
+    await getCustomers().then((customers) => {
+        res.status(200).json(customers);
+    });
+});
 
 export default app;
